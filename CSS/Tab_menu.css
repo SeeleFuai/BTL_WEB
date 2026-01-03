@@ -1,0 +1,107 @@
+
+*{
+    font-family: 'Saira', sans-serif;
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+.container
+{
+    margin: 0px auto ;
+    max-width: 960px;
+    
+}
+
+#tabmenu
+{
+    width: 100%;
+
+    margin: 0 auto;
+    list-style: none;
+    /* width: fit-content; */
+    /* margin-top: 10rem; */
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: white;
+
+    
+    border-bottom: 3px solid gainsboro;
+}
+#tabmenu li
+{
+    /* margin: 0 5px; */
+    margin-right: 10px;
+}
+#tabmenu li a
+{
+    color: black;
+    display: block;
+    padding: 18px 20px;
+    text-decoration: none;
+    position: relative;
+}
+#tabmenu li a::after
+{
+    content: "";
+    height: 3px;
+    width: 100%;
+    left: 0px;
+    bottom: -3px;
+    background: transparent;
+    position: absolute;
+}
+#tabmenu li.active a::after,#tabmenu li:hover a::after
+{
+    background: var(--red);
+
+}
+
+.info
+{
+    margin: 20px 0;
+
+}
+
+.id_item_info
+{
+    margin: 20px 0;
+    min-height: 350px;
+}
+
+.id_item_info .info h2
+{
+    padding: 10px 0;
+    width: 100%;
+    text-align: left;
+}
+
+.id_item_info .info .content
+{
+    padding-left: 10px;
+}
+
+.id_item_info .info .content .info-container
+{
+    display: flex;
+    justify-content: flex-start;
+    align-items: start;
+    padding-bottom: 10px;
+}
+
+.id_item_info .info .content .info-container label
+{
+    color: #b3b6b7;
+    min-width: 40%;
+}
+
+
+.id_item_info .info .content p,.id_item_info .info .content .info-container label
+{
+    word-spacing: 1.2;
+    line-height: 1.2;
+    font-size: 1.2rem;
+}
+

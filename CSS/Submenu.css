@@ -1,0 +1,118 @@
+:root
+{
+    --dropdown-width: 150px;
+}
+
+.item, .item .submenu > ul
+{
+    list-style: none;
+}
+
+.item .submenu
+{
+    position: relative;
+}
+
+.item .submenu .dropdown
+{
+    position: absolute;
+    width: 200%;
+    width: var(--dropdown-width);
+    /* background-image: linear-gradient(rgba(199, 0, 56, 0.4), rgba(255, 88, 51, 0.4)); */
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 5px;
+    border-bottom: 2px solid var(--orange);
+
+
+    visibility: hidden;
+    transform: translateY(20px);
+    opacity: 0.2;
+    
+    
+}
+.item .submenu ul.dropdown li
+{
+    margin: 0 auto;
+    padding: 5px;
+
+    border-bottom: 1px solid rgba(128, 128, 128, 0.397);
+}
+.item .submenu ul.dropdown li > a
+{
+    text-align: left;
+    padding-left: 10px;
+    color: black;
+    display: block;
+    
+    font-size: 1.2rem;
+    font-weight: 500;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    
+}
+.item .submenu ul.dropdown li > button
+{
+    display: block;
+    outline: none;
+    border: none;
+
+    display:block;
+    text-align: left;
+    padding-left: 10px;
+    color: black;
+    background: transparent;
+    
+    font-size: 1.2rem;
+    font-weight: 500;
+
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+}
+.item:hover ul.dropdown
+{   
+    
+    visibility: visible;
+    transition: 0.3s;
+
+    transform: translateY(0);
+    opacity: 1;
+} 
+
+.item .submenu ul.dropdown li:hover
+{
+    transition: 0.5s;
+    background-color: rgba(189, 195, 199, 0.5);
+    border-radius: 5px;
+}
+
+
+/*  */
+.item .submenu ul.dropdown ul.dropdown
+{
+    visibility: hidden;
+    list-style: none;
+    left: var(--dropdown-width);
+    transform: translateY(-40px);
+    opacity: 0.2;
+
+
+}
+ul.dropdown .dropdown_1
+{
+    width: fit-content !important;
+}
+
+.item .submenu ul.dropdown li:hover .dropdown_1
+{
+    visibility: visible;
+    transform: translateY(-27px);
+    transition: 0.5s;
+    opacity: 1;
+    transition-timing-function: ease-in-out;
+}

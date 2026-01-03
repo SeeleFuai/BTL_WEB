@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thông Tin Sản Phẩm</title>
+
+    <!-- ========================= CSS ========================= -->
+    <!-- <link rel="stylesheet" href="/CSS/swiper.css"> -->
+    <link rel="stylesheet" href="/CSS/Main.css">
+    <link rel="stylesheet" href="/CSS/Submenu.css">
+    <link rel="stylesheet" href="/CSS/Item_info.css">
+    <link rel="stylesheet" href="/CSS/Tab_menu.css">
+    <link rel="stylesheet" href="/CSS/Pagination.css">
+    <link rel="stylesheet" href="/CSS/cart_tab.css">
+    <link rel="stylesheet" href="/CSS/notification.css">
+
+    <!-- ========================= BOX ICON ========================= -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.13.0/css/all.min.css"/>
+    
+
+    <!-- ========================= SWIPER ========================= -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+
+<!-- Header --> 
+<header id="wapper" class="">
+    <nav id="header">
+        <div>
+            <a href="/HTML/Main_theme.html" class="logo">
+                <img src="../asset/logo/logo.png" style="width: 100px;" alt="logo">
+            </a>
+        </div>
+        
+        <ul class="item">
+            <li class="submenu">
+                <a href="#Home" id="SanPham">Sản Phẩm</a>
+                <ul class="dropdown">
+                    <li><button id="HeaderCart">Giỏ Hàng</button></li>
+                    <li><button id="HeaderBell">Thông Báo</button></li>
+                </ul>
+            </li>
+        </ul>
+
+        <ul class="item">
+            <li class="submenu">
+                <a>Top Sản Phẩm</a>
+                <ul class="dropdown">
+                    <li>
+                        <a>Combo</a>
+                        <ul class="dropdown dropdown_1">
+                            <li><a href="../HTML/Item_info.html?id=94">Combo Bò Kobe</a></li>
+                            <li><a href="../HTML/Item_info.html?id=111">Combo Tốc Hành</a></li>
+                            <li><a href="../HTML/Item_info.html?id=107">Combo Siêu Đại Tiệc</a></li>
+                            <li><a href="../HTML/Item_info.html?id=100">Combo Gia Trưởng</a></li>
+                        </ul>
+                    </li>
+
+                    <li>
+                        <a >Bim Bim</a>
+                        <ul class="dropdown dropdown_1">
+                            <li><a href="../HTML/Item_info.html?id=26">O'star Kim Chi</a></li>
+                            <li><a href="../HTML/Item_info.html?id=27">O'star Rong Biển</a></li>
+                            <li><a href="../HTML/Item_info.html?id=22">Lay's Sườn Nướng</a></li>
+                            <li><a href="../HTML/Item_info.html?id=24">Lay's Truffle</a></li>
+                            <li><a href="../HTML/Item_info.html?id=23">Lay's Tôm Hùm</a></li>
+                            <li><a href="../HTML/Item_info.html?id=15">Doritos BBQ</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a >Kẹo</a>
+                        <ul class="dropdown dropdown_1">
+                            <li><a href="../HTML/Item_info.html?id=70">Kẹo Dẻo Alpenliebe</a></li>
+                            <li><a href="../HTML/Item_info.html?id=64">KitKat</a></li>
+                            <li><a href="../HTML/Item_info.html?id=65">KitKat Matcha</a></li>
+                            <li><a href="../HTML/Item_info.html?id=67">Kẹo Dẻo Xoài</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li>
+                        <a href="#">item_4</a>
+                        <ul class="dropdown dropdown_1">
+                            <li><a href="#">item_1.1</a></li>
+                            <li><a href="#">item_2.1</a></li>
+                            <li><a href="#">item_3.1</a></li>
+                            <li><a href="#">item_4.1</a></li>
+                        </ul>
+                    </li> -->
+                </ul>
+            </li>
+        </ul>
+
+        <!-- <ul class="item">
+            <li class="submenu">
+                <a href="#">Khuyến Mại</a>
+                <ul class="dropdown">
+                    <li><a href="#">item_1</a></li>
+                    <li><a href="#">item_2</a></li>
+                    <li><a href="#">item_3</a></li>
+                    <li><a href="#">item_4</a></li>
+                </ul>
+            </li>
+        </ul> -->
+
+        <div id="card">
+            <div class="storage_search_bar">
+                <div class="search_bar">
+                    <i class='bx bx-search'></i>
+                    <input type="text" id="search_" placeholder="bim bim">
+                </div>
+            </div>
+
+
+            <div class="card__bell cart__">
+                <i class='bx bx-bell'></i>
+                <span>0</span>
+            </div>
+
+            <div class="card__cart cart__">
+                <i class='bx bx-cart-alt'></i>
+                <span>0</span>
+            </div>
+
+            <div class="card__user cart__">
+                <i class='bx bx-user'></i>
+            </div>
+        </div>
+    </nav>
+</header>
+    <!----------------------------------bs_Main_theme--------------------------------------->
+<section class="product" id="spacer">
+    <div class="container">
+        <div class="product-content">
+            <div class="product-content-left">
+                    <img src="" alt="item_img">
+            </div>
+
+            <div class="product-content-right">
+                <h2 class="product-title"></h2>
+                <p class="price">
+                    <span class="current-price"></span>
+                    <!-- <span class="old-price">10.000đ</span> -->
+                    <span class="discount"></span>
+                </p>
+                <div class="product-rating">
+                    <span class="rating-stars">★ ★ ★ ★ ☆</span>
+                    <span class="rating-number">4.7</span>
+                    <span class="rating-count">67 Đánh Giá</span>
+                    <span class="sold"></span>
+                </div>
+
+                <p class="return-policy"><br>✔ Trả hàng miễn phí 15 ngày</p>
+                <p class="shipping">✔ Giao hàng toàn quốc</p>
+                <p class="return-policy">✔ Trả hàng miễn phí 30 ngày - Chính hãng 100%</p>
+
+                <!-- <div class="quantity">
+                    <button onclick="decreaseQuantity()">-</button>
+                    <input type="number" id="quantity" value="1" min="1">
+                    <button onclick="increaseQuantity()">+</button>
+                </div> -->
+
+                <div class="buttons">
+                    <button class="add-to-cart"> Thêm vào giỏ hàng</button>
+                    <button class="buy-now">Mua ngay</button>
+                </div>
+            </div>   
+        </div>
+    </div>
+</section>
+
+<section class="product ">
+    <div class="container">
+        <ul id="tabmenu">
+            <li class="active"><a href="#chi_tiet">Chi tiết sản phẩm</a></li>
+            <li><a href="#mo_ta">Mô tả sản phẩm</a></li>
+            <li><a href="#danh_gia">Đánh giá</a></li>
+        </ul>
+
+        <div class="id_item_info" >
+            <div id="chi_tiet" class="info">
+                <h2>CHI TIẾT</h2>
+                <div class="content">
+                    <div class="info-container">
+                        <label for="brand">Thương hiệu</label>
+                        <p id="brand"></p>
+                    </div>
+                    <div class="info-container">
+                        <label for="expiration_date">Hạn sử dụng</label>
+                        <p id="expiration_date"></p>
+                    </div>
+                    <div class="info-container">
+                        <label for="origin">Xuất xứ</label>
+                        <p id="origin"></p>
+                    </div>
+                    <div class="info-container">
+                        <label for="weight">Trọng Lượng</label>
+                        <p id="weight"></p>
+                    </div>
+                    <div class="info-container">
+                        <label for="ingredient">Thành Phần</label>
+                        <p id="ingredient"></p>
+                    </div>
+                    <div class="info-container">
+                        <label for="sendfrom">Được gửi từ</label>
+                        <p id="sendfrom"></p>
+                    </div>
+                </div>
+            </div>
+    
+            <div id="mo_ta" class="info">
+                <h2>MÔ TẢ</h2>
+                <div class="content">
+                    <!-- <div class="info-container">
+                        <label for="brand">Mô tả sản phẩm</label>
+                        <p id="describe"></p>
+                    </div> -->
+
+                    <p id="describe"></p>
+                </div>
+            </div>
+            
+            <div id="danh_gia" class="info">
+                <h2>ĐÁNH GIÁ TỪ KHÁCH HÀNG</h2>
+                <div class="content"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="product" id="main__">
+    <div class="greeting"><h2>CÓ THỂ BẠN QUAN TÂM</h2></div>
+    <div class="product-grid" id="SimilarItemList"></div>
+    <ul class="list_page pagination"></ul>
+    
+    <div class="cart-tab">
+        <h3>GIỎ HÀNG CỦA TÔI</h3>
+        <div class="list-cart">
+            <!-- <div class="ITEM">
+                <div class="ImgContainer">
+                    <img src="../asset/anhbimbim/bimbimcay.jpg" alt="item">
+                </div>
+                <div class="CartTitle">
+                    Name
+                </div>
+                <div class="CartPrice">
+                    20000
+                </div>
+                <div class="quantity">
+                    <span class="minus"><</span>
+                    <span>1</span>
+                    <span class="plus">></span>
+                </div>
+            </div> -->
+
+        </div>
+
+        <div class="button-container">
+            <button class="close-cart-tab">ĐÓNG</button>
+            <a href="../HTML/Check_out.html" class="check-out"></a>
+        </div>
+    </div>
+
+    <div class="noti-tab">
+        <h3>THÔNG BÁO CỦA TÔI</h3>
+        <div class="toolContainer">
+            <button class="MarkAsRead">ĐÁNH ĐẤU ĐÃ ĐỌC</button>
+            <button class="DeleteAll">XÓA THÔNG BÁO</button>
+        </div>
+        
+        <div class="list-noti">
+            <!-- <div class="notificationCard unread">
+                <img src="/asset/anhbimbim/bimbimcay.jpg" alt="">
+                <p>Sản phẩm A đã được thêm vào giỏ</p>
+            </div> -->
+        </div>
+
+        <div class="button-container">
+            <button class="close-bell-tab">ĐÓNG</button>
+        </div>
+    </div>
+    
+</section>
+
+    <div id="back_to_top">
+        <i class='bx bx-arrow-to-top' ></i>
+    </div>
+
+    <!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div class="col">
+            <div class="col-name">DỊCH VỤ KHÁCH HÀNG</div>
+            <ul class="link-container">
+                <li><a href="#">Đơn Hàng</a></li>
+                <li><a href="#">Hướng Dẫn Mua Hàng/Đặt Hàng</a></li>
+                <li><a href="#">Trả Hàng/Hoàn Tiền</a></li>
+                <li><a href="#">Liên Hệ Chúng Tôi</a></li>
+                <li><a href="#">Chính Sách Bảo Hành/Đổi Trả</a></li>
+            </ul>
+        </div>
+
+        <div class="col">
+            <div class="col-name">THANH TOÁN</div>
+            <ul class="img-container">
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/d4bbea4570b93bfd5fc652ca82a262a8" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/a0a9062ebe19b45c1ae0506f16af5c16" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/38fd98e55806c3b2e4535c4e4a6c4c08" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/bc2a874caeee705449c164be385b796c" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/2c46b83d84111ddc32cfd3b5995d9281" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/5e3f0bee86058637ff23cfdf2e14ca09" alt=""></a></li>
+            </ul>
+        </div>
+
+        <div class="col">
+            <div class="col-name">ĐƠN VỊ VẬN CHUYỂN</div>
+            <ul class="img-container">
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/vn-11134258-7ras8-m20rc1wk8926cf" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/vn-50009109-64f0b242486a67a3d29fd4bcf024a8c6" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/957f4eec32b963115f952835c779cd2c" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/0d349e22ca8d4337d11c9b134cf9fe63" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/3900aefbf52b1c180ba66e5ec91190e5" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/6e3be504f08f88a15a28a9a447d94d3d" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/0b3014da32de48c03340a4e4154328f6" alt=""></a></li>
+                <li><a target="_blank" rel="noopener noreferrer"><img src="https://down-vn.img.susercontent.com/file/vn-50009109-ec3ae587db6309b791b78eb8af6793fd" alt=""></a></li>
+            </ul>
+        </div>
+
+        <div class="col">
+            <div class="col-name">THEO DÕI CHÚNG TÔI</div>
+            <ul class="link-container">
+                <li><i class='bx bxl-facebook-circle'></i><a href="#">Facebook</a></li>
+                <li><i class='bx bxl-facebook-circle'></i><a href="#">Facebook</a></li>
+                <li><i class='bx bxl-facebook-circle'></i><a href="#">Facebook</a></li>
+                <li><i class='bx bxl-linkedin-square'></i><a href="#">LinkedIn</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="spacer"></div>
+    
+</footer>
+
+    <!-- ========================= Lib ========================= -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+
+
+    <!-- ========================= JS ========================= -->
+    <script src="/JS/database.js"></script>
+
+    <script src="/JS/Animated_Header.js"></script>
+    <script src="/JS/Header.js"></script>
+    
+    
+    <script src="/JS/Tab_menu.js"></script>
+    <script src="/JS/Item_main_menu.js"></script>
+    <script src="/JS/Item_info.js"></script>
+    <script src="/JS/Cart.js"></script>
+    <script src="/JS/notification.js"></script>
+    <script src="/JS/Pagination.js"></script>
+    
+</body>
+</html>

@@ -1,0 +1,143 @@
+
+.card__cart
+{
+    position: relative;
+}
+
+.card__cart span
+{
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.6);
+    color: var(--red);
+    top:50%;
+    left: 50%;
+    font-size: .9rem;
+    font-weight: 700;
+    text-align: center;
+    
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cart-tab
+{
+    border-left: 2px solid var(--red);
+    border-radius: 5px;
+    background-image: url('/asset/background_img/restaurant_icons.png');
+    width: 400px;
+    max-width: 100%;
+    position: fixed;
+    top: 120px;
+    right: 0;
+    bottom: 0;
+    display: grid;
+    grid-template-rows: 70px 1fr 70px;
+    z-index:3;
+
+
+    right: -400px;
+    transition: .5s;
+}
+#main__.cart-tab-active > .cart-tab
+{
+    right: 0 !important;
+}
+
+.cart-tab .button-container
+{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* gap: .2rem; */
+}
+.cart-tab .button-container button
+{
+    cursor: pointer;
+    border: none;
+}
+.cart-tab .button-container a.check-out
+{
+    text-decoration: none;
+    background-image: linear-gradient(var(--red),var(--orange));
+    color: white;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.cart-tab .button-container button.close-cart-tab
+{
+    font-size: 1.05rem;
+    background-color: #ff6600 !important;
+    color: white;
+}
+
+/*  */
+.cart-tab h3
+{
+    padding: 20px;
+    font-weight: 500;
+    text-align: center;
+}
+.cart-tab .list-cart
+{
+    padding: 0 0 .4rem .5rem;
+}
+
+.cart-tab .list-cart .ITEM .ImgContainer img
+{
+    display: flex;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    
+}
+
+.cart-tab .list-cart .ITEM
+{
+    display: grid;
+    grid-template-columns: 70px 120px 50px 1.25fr;
+    gap: 10px;
+    margin: 4px 0;
+    
+    text-align: center;
+    align-items: center;
+}
+
+.list-cart .ITEM .quantity span
+{
+    display: inline-block;
+    /* width: 25px; */
+    /* height: 25px; */
+    padding: 5px 9px;
+    background-color: var(--red);
+    color: white;
+    border-radius: 50%;
+    cursor: pointer;
+    /* text-align: center; */
+}
+.list-cart .ITEM .quantity span:nth-child(2)
+{
+    background-color: transparent;
+    color: black;
+}
+
+.list-cart .ITEM:nth-child(even)
+{
+    background-color: rgba(128, 128, 128, 0.2);
+}
+
+.cart-tab .list-cart
+{
+    overflow: auto;
+}
+.cart-tab .list-cart::-webkit-scrollbar
+{
+    width: 0;
+}
+
+

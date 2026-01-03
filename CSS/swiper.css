@@ -1,0 +1,82 @@
+
+.list_item .card_item
+{
+
+    list-style: none;
+    padding-bottom: 20px;
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.list_item .card_item .card_link
+{   
+    /* width:  fit-content; */
+    width: 100%;
+    display: block;
+    text-decoration: none;
+    /* background-color: white; */
+    margin: 10px;
+    border-radius: 10px;
+}
+.list_item .card_item .card_link .card_img
+{
+    width: 100%;
+    max-width: 300px;
+    min-width: 40px;
+    aspect-ratio: 4/4;
+    object-fit: cover;
+    border-radius: 10px;
+    animation: floating 4s ease-in-out infinite;;
+
+}
+
+@keyframes floating 
+{
+    0%
+    {
+        box-shadow: 0 5px 15px 0px rgba(0, 0, 0, 0.6);
+        transform: translateY(0px);
+    }
+    50%
+    {
+        box-shadow: 0 15px 15px 0px rgba(0, 0, 0, 0.2);
+        transform: translateY(-2px);
+    }
+    100%
+    {   
+        box-shadow: 0 5px 15px 0px rgba(0, 0, 0, 0.6);
+        transform: translateY(0px);
+    }
+} 
+
+
+
+.swiper .swiper-pagination-bullet
+{
+    width: 10px;
+    height: 10px;
+    background: red;
+    opacity: 0.5;
+
+}
+.swiper .swiper-pagination-bullet-active
+{
+    opacity: 1;
+}
+
+
+
+.swiper .swiper-slide-btn
+{
+    
+    color: red;
+}
+
+.swiper .swiper-slide-btn:hover .swiper-slide-btn
+{
+    opacity: 0.5;
+}
+
+
